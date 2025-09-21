@@ -1,4 +1,5 @@
 Project Overview
+
 The implementation focuses on pricing a down-and-out barrier certificate issued by BNP Paribas with a 62.5% knock-out barrier relative to the initial S&P 500 level. The certificate features a unique "Twin Win" payoff structure that provides investors with upside participation while offering protection against moderate market declines, making it an ideal candidate for Monte Carlo pricing due to its path-dependent nature.
 
 Technical Implementation
